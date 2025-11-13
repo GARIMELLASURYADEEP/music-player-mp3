@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MUSICMP3</string>
+    <string name="import_file">Import Files</string>
+    <string name="import_folder">Import Folder</string>
+    <string name="reset_data">🧹 Reset Data</string>
+    <string name="no_song_selected">No song selected</string>
+    <string name="volume">Volume</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="bass">Bass</string>
+    <string name="treble">Treble</string>
+    <string name="loudness">Loudness</string>
+    <string name="songs">Songs</string>
+    <string name="loop_off">Loop: Off</string>
+    <string name="loop_all">Loop: All</string>
+    <string name="loop_one">Loop: One</string>
+    
+    <string-array name="loop_modes">
+        <item>Loop: Off</item>
+        <item>Loop: All</item>
+        <item>Loop: One</item>
+    </string-array>
+    
+    <string-array name="eq_presets">
+        <item>Normal</item>
+        <item>Bass Boosted</item>
+        <item>Treble Boosted</item>
+        <item>Loudness Boosted</item>
+        <item>Classical</item>
+        <item>Dance</item>
+        <item>EDM</item>
+        <item>Hip-Hop</item>
+        <item>Heavy Metal</item>
+        <item>Deep House</item>
+    </string-array>
+</resources>
